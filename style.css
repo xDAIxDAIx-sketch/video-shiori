@@ -1,0 +1,46 @@
+:root {
+	color-scheme: light dark;
+	--background: #ffffff;
+	--text: #17201f;
+	--line: #d5dcdb;
+	--link: #0b6e69;
+}
+
+@media (prefers-color-scheme: dark) {
+	:root {
+		--background: #1d2625;
+		--text: #edf2f1;
+		--line: #3b4846;
+		--link: #7fd0ca;
+	}
+}
+
+body {
+	max-width: 680px;
+	margin: 0 auto;
+	padding: 48px 20px;
+	background: var(--background);
+	color: var(--text);
+	font: 16px/1.8 system-ui, "Hiragino Sans", "Yu Gothic UI", "Noto Sans CJK JP", sans-serif;
+	overflow-wrap: anywhere;
+}
+
+h1 {
+	margin: 0 0 16px;
+	font-size: 28px;
+}
+
+h2 {
+	margin: 36px 0 8px;
+	font-size: 19px;
+}
+
+a {
+	color: var(--link);
+}
+
+footer {
+	margin-top: 48px;
+	padding-top: 16px;
+	border-top: 1px solid var(--line);
+}
